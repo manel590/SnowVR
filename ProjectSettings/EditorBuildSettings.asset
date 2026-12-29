@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Snow.unity
+    guid: aee30c9e6f0b63c4fa970b3e72b3fd9d
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4146d8fff9166a7498ebddf1fcaf6e8a, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 99802a915b88c2a4eb36fae393646fda, type: 2}

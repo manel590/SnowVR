@@ -1,0 +1,41 @@
+# Made by Unity on every computer
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.utmp/
+*.csproj
+*.sln
+*.slnx
+*.user
+.vs/
+.idea/
+.vscode/
+.vsconfig
+__pycache__/
+
+# Made by our own builder: Tools/unity.ps1 scene
+/Assets/Generated/
+/Assets/Generated.meta
+/Assets/Scenes/
+/Assets/Scenes.meta
+
+# Test pictures, downloads and the Wi-Fi share page
+/Screenshots/
+/Share/
+/Tools/source/
+
+# Private: has a token and a network address, the Meta SDK makes it again
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta
+
+# Never upload keys
+*.keystore
+*.jks
+*.apk
+*.aab
+.env*
+.claude/settings.local.json
